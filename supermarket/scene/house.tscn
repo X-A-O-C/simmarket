@@ -9,7 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://bs2vl0tyhf5ol" path="res://image/tablehome.png" id="4_qg36w"]
 [ext_resource type="PackedScene" uid="uid://cuji1fbr88ypt" path="res://scene/interaction/objects/lamp.tscn" id="5_52fq0"]
 [ext_resource type="PackedScene" uid="uid://cxnmnniljweak" path="res://scene/interaction/objects/door.tscn" id="6_66jkb"]
-[ext_resource type="Texture2D" uid="uid://bu2fd0603cyqw" path="res://image/book1.png" id="7_00wbv"]
+[ext_resource type="Texture2D" uid="uid://bu2fd0603cyqw" path="res://image/MiniAssets/book1.png" id="7_00wbv"]
 [ext_resource type="Texture2D" uid="uid://cobglqwcvsmvj" path="res://image/book2.png" id="8_rgl2q"]
 [ext_resource type="PackedScene" uid="uid://bi6os7ujenqff" path="res://scene/interaction/objects/Bed.tscn" id="9_1mg4w"]
 [ext_resource type="Texture2D" uid="uid://bmjqcmep7j3hy" path="res://image/book3.png" id="9_e7veg"]
