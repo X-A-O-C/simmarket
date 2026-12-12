@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cver4xfjyj74p"
-path="res://.godot/imported/cashregister.png-46fbe25af8cf2ad1a68926433b9d1f3b.ctex"
+path="res://.godot/imported/cashregister.png-eafe9057976f58ee86fc458ee5390c14.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://image/cashregister.png"
-dest_files=["res://.godot/imported/cashregister.png-46fbe25af8cf2ad1a68926433b9d1f3b.ctex"]
+source_file="res://cashregister.png"
+dest_files=["res://.godot/imported/cashregister.png-eafe9057976f58ee86fc458ee5390c14.ctex"]
 
 [params]
 

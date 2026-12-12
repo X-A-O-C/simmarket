@@ -13,9 +13,9 @@ func _ready() -> void:
 
 func _physics_process(_delta: float) -> void:
   if is_navigation_finished():
-    go_to_a_point_from_shopping_list()
-      
-      
+	go_to_a_point_from_shopping_list()
+	  
+	  
 
   var next_pos: Vector2 = get_next_path_position()
   
@@ -27,25 +27,25 @@ func _physics_process(_delta: float) -> void:
 
 func go_to_a_point_from_shopping_list() -> void:
   if points.is_empty(): 
-    return   
+	return   
   print(dic)
   if dic == {}:
-    if is_navigation_finished():
-      if target_position == points[-1].global_position:
-        print("Koniec")
-        target_position = points[-2].global_position
-        return
-      elif target_position != points[-2].global_position:
-        print("DAE")
-        target_position = points[-1].global_position
-      else:
-        get_parent().queue_free()
-        return
-    return
+	if is_navigation_finished():
+	  if target_position == points[-1].global_position:
+		print("Koniec")
+		target_position = points[-2].global_position
+		return
+	  elif target_position != points[-2].global_position:
+		print("DAE")
+		target_position = points[-1].global_position
+	  else:
+		get_parent().queue_free()
+		return
+	return
   var k = dic.keys().pick_random()
   if dic[k] >= 1:
-    get_parent().shopping_list[k] -= 1
-    var random_marker = points.pick_random()
-    target_position = random_marker.global_position
+	get_parent().shopping_list[k] -= 1
+	var random_marker = points.pick_random()
+	target_position = random_marker.global_position
   if dic[k] == 0:
-    dic.erase(k)
+	dic.erase(k)

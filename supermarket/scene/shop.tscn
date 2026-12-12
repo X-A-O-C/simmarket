@@ -210,3 +210,4 @@ npc_spawn_intervall = null
 max_npc_amount = null
 
 [node name="Npc" parent="NPC_spawner" unique_id=281191698 instance=ExtResource("9_tartn")]
+shopping_list = null

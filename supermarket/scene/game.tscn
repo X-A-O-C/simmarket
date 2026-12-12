@@ -3,8 +3,6 @@
 [ext_resource type="Texture2D" uid="uid://d227df11qmfc4" path="res://image/tileset.png" id="1_xwcet"]
 [ext_resource type="PackedScene" uid="uid://bk2l0q1p0phyp" path="res://scene/player.tscn" id="3_33cqm"]
 [ext_resource type="PackedScene" uid="uid://bhwo1yodsfo2b" path="res://scene/interaction/objects/scene_change.tscn" id="3_xwcet"]
-[ext_resource type="Texture2D" uid="uid://74tjbg0oa5r3" path="res://image/tree.png" id="4_xwcet"]
-[ext_resource type="Texture2D" uid="uid://7786tfo1b2u5" path="res://image/doorsingle.png" id="5_p1ry8"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_33cqm"]
 texture = ExtResource("1_xwcet")
@@ -82,13 +80,10 @@ position = Vector2(-2, 1)
 [node name="tree" type="Sprite2D" parent="." unique_id=1449662833]
 position = Vector2(-292, -129)
 scale = Vector2(1.8947369, 1.8947369)
-texture = ExtResource("4_xwcet")
 
 [node name="work" type="Sprite2D" parent="." unique_id=1781068339]
 position = Vector2(-56, 1)
-texture = ExtResource("5_p1ry8")
 
 [node name="house" type="Sprite2D" parent="." unique_id=1674167807]
 position = Vector2(40, -5)
-texture = ExtResource("5_p1ry8")
 flip_h = true

@@ -6,17 +6,17 @@ const NPC_SCENE = preload("res://scene/npc.tscn")
 @onready var player: Player = $"../Player"
 var can_spawn_an_npc = true
 func _process(_delta: float) -> void:
-    spawn_npc()
+	spawn_npc()
 
 func spawn_npc():
-    if can_spawn_an_npc:
-      if int(player.hour_label.text) in range(6,16):
-        if self.get_child_count() >= max_npc_amount:
-          return
-        can_spawn_an_npc = false
-        var npc_instance = NPC_SCENE.instantiate()
-        add_child(npc_instance)
-        await get_tree().create_timer(npc_spawn_intervall).timeout
-        can_spawn_an_npc = true
-    else:
-      return
+	if can_spawn_an_npc:
+	  if int(player.hour_label.text) in range(6,16):
+		if self.get_child_count() >= max_npc_amount:
+		  return
+		can_spawn_an_npc = false
+		var npc_instance = NPC_SCENE.instantiate()
+		add_child(npc_instance)
+		await get_tree().create_timer(npc_spawn_intervall).timeout
+		can_spawn_an_npc = true
+	else:
+	  return

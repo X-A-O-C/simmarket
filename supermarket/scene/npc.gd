@@ -24,9 +24,9 @@ func _ready() -> void:
   generate_object(body, Vector2(20,24), [2,1])
   var random = randi_range(0,3)
   if random == 2:
-    body.z_index = -3
+	body.z_index = -3
   else:
-    body.z_index = -2
+	body.z_index = -2
   generate_object(hand_left, Vector2(4,4), [2,1])
   hand_right.region_rect = hand_left.region_rect
   generate_object(legs, Vector2(14,0), [2,0])
@@ -34,18 +34,18 @@ func _ready() -> void:
   shopping_list = generate_shopping_list()
   
 func generate_object(object: Sprite2D, spacing: Vector2, max_random: Array) ->  void:
-    @warning_ignore("shadowed_variable_base_class")
-    var position: Vector2 = Vector2(randi_range(0,max_random[0]) * spacing.x,  randi_range(0,max_random[1]) * spacing.y)
-    object.region_rect = Rect2(position, object.region_rect.size)
+	@warning_ignore("shadowed_variable_base_class")
+	var position: Vector2 = Vector2(randi_range(0,max_random[0]) * spacing.x,  randi_range(0,max_random[1]) * spacing.y)
+	object.region_rect = Rect2(position, object.region_rect.size)
 
 func generate_shopping_list() -> Dictionary:
   var items: Dictionary = SaveManager.game_data["items"]
   var szopping_list: Dictionary = {}
   for k in items:
-    var v = items[k]
-    var item_amount = randi_range(0, max(0, ceil(v / 2)))
-    szopping_list[k] = item_amount
-    
+	var v = items[k]
+	var item_amount = randi_range(0, max(0, ceil(v / 2)))
+	szopping_list[k] = item_amount
+	
   return szopping_list
   
 #func get_the_move
